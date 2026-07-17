@@ -1,2 +1,0 @@
-# dreampath-abroad
-educational consultancy
